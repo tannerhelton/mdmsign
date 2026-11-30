@@ -21,21 +21,21 @@ categories = ["command-line-utilities", "development-tools"]
 [workspace.dependencies]
 mdmsign-core = { path = "crates/mdmsign-core", version = "=0.1.0" }
 
-anyhow = "=1.0.104"
+anyhow = "=1.0.105"
 apple-codesign = { version = "=0.29.0", default-features = false, features = ["notarize"] }
 apple-xar = "=0.20.0"
 base64 = "=0.23.1"
 bcder = "=0.7.7"
-bytes = "=1.12.1"
+bytes = "=1.12.2"
 chrono = { version = "=0.4.45", default-features = false, features = ["clock", "serde", "std"] }
-clap = { version = "=4.6.7", features = ["derive"] }
-clap_complete = "=4.6.11"
-clap_mangen = "=0.3.3"
+clap = { version = "=4.6.9", features = ["derive"] }
+clap_complete = "=4.6.12"
+clap_mangen = "=0.3.4"
 cryptographic-message-syntax = "=0.27.0"
 hex = "=0.4.3"
 p12-keystore = "=0.2.1"
-plist = "=1.10.1"
-rpassword = "=7.5.4"
+plist = "=1.10.4"
+rpassword = "=7.5.5"
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = "=1.0.154"
 tempfile = "=3.27.0"
